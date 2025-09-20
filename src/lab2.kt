@@ -1,3 +1,5 @@
 fun main() {
-    println("hello")
+
+    val n =10
+    println(n)
 }
